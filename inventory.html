@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Inventory Management System</h1>
+
+<div id="inventoryManagement">
+    <div class="flex-container">
+        <div class="container">
+            <h2>Add to Inventory</h2>
+            <label for="productName">Product Name:</label>
+            <input type="text" id="productName" placeholder="Enter product name" required>
+            <label for="productQuantity">Product Quantity:</label>
+            <input type="number" id="productQuantity" placeholder="Enter product quantity" required>
+            <label for="quantityType">Quantity Type:</label>
+            <select id="quantityType">
+                <option value="kg">kg</option>
+                <option value="g">g</option>
+                <option value="pieces">pieces</option>
+                <option value="liters">liters</option>
+                <option value="m">meters</option>
+            </select>
+            <label for="productPriceSingle">Price for One Item (INR):</label>
+            <input type="number" id="productPriceSingle" placeholder="Enter price for one item" required>
+            <label for="totalPrice">Total Price (INR):</label>
+            <input type="text" id="totalPrice" readonly>
+            <button onclick="addProduct()">Add Product</button>
+        </div>
+        <div class="container">
+            <h2>Delete from Inventory</h2>
+            <label for="delProductName">Product Name:</label>
+            <input type="text" id="delProductName" placeholder="Enter product name" required>
+            <label for="delProductQuantity">Product Quantity:</label>
+            <input type="number" id="delProductQuantity" placeholder="Enter product quantity" required>
+            <label for="delQuantityType">Quantity Type:</label>
+            <select id="delQuantityType">
+                <option value="kg">kg</option>
+                <option value="g">g</option>
+                <option value="pieces">pieces</option>
+                <option value="liters">liters</option>
+                <option value="m">meters</option>
+            </select>
+            <button onclick="deleteProduct()">Delete Product</button>
+        </div>
+    </div>
+
+    <h2>Product Inventory</h2>
+    <table id="inventoryTable">
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Quantity</th>
+                <th>Quantity Type</th>
+                <th>Total Price (INR)</th>
+                <th>Quantity & Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Product list will be populated here -->
+        </tbody>
+    </table>
+</div>
+
+<script src="inventoryScript.js"></script>
+
+</body>
+</html>
